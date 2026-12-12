@@ -4,38 +4,272 @@
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <meta name="p:domain_verify" content="ae7cb940c848116039fbca757d6b8b10"/>
+    <meta name="description" content="Shohjahon Sharobiddinov — photographer, videographer, designer and mobile & frontend developer.">
+    <meta name="theme-color" content="#0a0a0a">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
     <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css">
     <link rel="stylesheet" href="style.css">
-    <title>Portfolio Website</title>
+    <title>Shohjahon — Photography &amp; Development</title>
 </head>
 <body>
-    <header>
-        <a href="#" class="logo">Shohjahon</a>
-        <nav>
-            <a href="#" class="active">Home</a>
+    <!-- ============ NAVIGATION ============ -->
+    <header class="navbar">
+        <a href="index.html" class="logo">Shohjahon<span>.</span></a>
+        <nav class="nav-links">
+            <a href="index.html" class="active">Home</a>
             <a href="photography.html">Photography</a>
-            <a href="android.html">Android Development</a>
+            <a href="android.html">Android</a>
+            <a href="#services">Services</a>
         </nav>
-        <div id="dark-mode"><i class="fa-solid fa-moon" ></i></div>
+        <a href="https://t.me/one_hostile_person" class="nav-cta" target="_blank" rel="noopener">Let's Talk</a>
+        <button class="nav-toggle" aria-label="Menu"><i class="fa-solid fa-bars"></i></button>
     </header>
-    <section class="home">
-        <div class="home-img">
-            <img src="logo.jpg">
-        </div>
-        <div class="home-content">
-            <h1>Hi, it's <span>Shohjahon Sharobiddinov</span></h1>
-            <h3 class="typing-text">I'm a <span></span></h3>
-            <p>I'm a student who study in Muhammad Al-Khwarizmi School. Professional photographer, videographer, designer, mobile developer, frontend developer and telegram bot creator. I take a pictures of all events in my school. </p>
-            <div class="social-icons">
-                <a href="https://www.instagram.com/1000sausages"><i  class="fa-brands fa-instagram"></i></a>
-                <a href="https://github.com/onehostileguy645"><i  class="fa-brands fa-github"></i></a>
-                <a href="https://t.me/one_hostile_person"><i  class="fa-brands fa-telegram"></i></a>
-            </div>
-            <a href="skills.html" class="btn">More</a>
-        </div>
-    </section>
 
-    <script src="app.js">
-    </script>
+    <main>
+        <!-- ============ HERO ============ -->
+        <section class="hero">
+            <div class="container">
+                <span class="label hero-eyebrow reveal">Photographer · Developer · Designer</span>
+                <h1 class="reveal">Capturing <em>moments</em>,<br>crafting <em>interfaces</em></h1>
+                <p class="hero-sub reveal">I'm Shohjahon — a student at Muhammad Al-Khwarizmi School. I photograph every event in my school, shoot video, design, and build Android apps, websites and Telegram bots.</p>
+                <div class="cta-group reveal">
+                    <a href="photography.html" class="btn btn-outline">View Work</a>
+                    <a href="https://t.me/one_hostile_person" class="btn btn-solid" target="_blank" rel="noopener">Get in Touch <i class="fa-solid fa-arrow-right"></i></a>
+                </div>
+            </div>
+
+            <!-- Neural network stage -->
+            <div class="container">
+                <div class="stage reveal">
+                    <svg class="node-svg" aria-hidden="true"></svg>
+
+                    <div class="live-pill">
+                        <span class="dot"></span>
+                        <span class="live">LIVE</span>
+                        <span class="status">Open for projects &amp; school events</span>
+                    </div>
+
+                    <figure class="satellite glass sat-1" data-node data-depth="1.2">
+                        <img src="2.jpg" alt="Night street in Samarkand" loading="lazy">
+                        <figcaption>Samarkand <small>Street</small></figcaption>
+                    </figure>
+                    <figure class="satellite glass sat-2" data-node data-depth="0.8">
+                        <img src="4.jpg" alt="Speaker on stage at a school TED-style event" loading="lazy">
+                        <figcaption>On Stage <small>Events</small></figcaption>
+                    </figure>
+                    <figure class="satellite glass sat-3" data-node data-depth="1">
+                        <img src="8.jpg" alt="Student speaking at school conference" loading="lazy">
+                        <figcaption>Conference <small>Reportage</small></figcaption>
+                    </figure>
+                    <figure class="satellite glass sat-4" data-node data-depth="1.4">
+                        <img src="samplecalc.png" alt="Sample Calc Android app screenshot" loading="lazy">
+                        <figcaption>Sample Calc <small>Android</small></figcaption>
+                    </figure>
+
+                    <div class="core glass">
+                        <div class="core-img"><img src="logo.jpg" alt="Shohjahon Sharobiddinov"></div>
+                        <div class="core-body">
+                            <div>
+                                <span class="label">Hi, it's</span>
+                                <h3>Shohjahon Sharobiddinov</h3>
+                                <p class="typing">I'm a <span data-words="Photographer|Videographer|Designer|Mobile Developer|Frontend Developer|Telegram Bot Creator"></span></p>
+                            </div>
+                            <div class="core-stats">
+                                <div><strong>24.5<small>MP</small></strong><span>Sensor</span></div>
+                                <div><strong>4K</strong><span>Video</span></div>
+                                <div><strong>6+</strong><span>Skills</span></div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- ============ FEATURES ============ -->
+        <section class="section" id="skills">
+            <div class="container">
+                <div class="section-head reveal">
+                    <span class="label">What I do</span>
+                    <h2>One person, <em>many lenses</em></h2>
+                    <p>From the first frame to the final pixel — I shoot, edit, design and ship.</p>
+                </div>
+                <div class="features">
+                    <article class="feature glass reveal">
+                        <div class="icon"><i class="fa-solid fa-camera"></i></div>
+                        <h3>Photography</h3>
+                        <p>Event reportage, portraits and architecture. I cover every event in my school on a Sony ZV-E10.</p>
+                    </article>
+                    <article class="feature glass reveal" data-delay="0.08">
+                        <div class="icon"><i class="fa-solid fa-video"></i></div>
+                        <h3>Videography</h3>
+                        <p>Short films, recaps and reels — up to 4K 24fps, or smooth 100fps slow motion in HD.</p>
+                    </article>
+                    <article class="feature glass reveal" data-delay="0.16">
+                        <div class="icon"><i class="fa-brands fa-android"></i></div>
+                        <h3>Android Apps</h3>
+                        <p>Jetpack Compose first, with a year of XML UI in both Java and Kotlin behind it.</p>
+                    </article>
+                    <article class="feature glass reveal" data-delay="0.24">
+                        <div class="icon"><i class="fa-solid fa-code"></i></div>
+                        <h3>Web &amp; Bots</h3>
+                        <p>Frontend sites like this one, interface design, and Telegram bots that automate the boring parts.</p>
+                    </article>
+                </div>
+            </div>
+        </section>
+
+        <!-- ============ PRICING ============ -->
+        <!-- NOTE: prices below are placeholders — edit data-single / data-monthly to your real rates -->
+        <section class="section" id="services">
+            <div class="container">
+                <div class="section-head reveal">
+                    <span class="label">Services</span>
+                    <h2>Simple, <em>honest</em> rates</h2>
+                    <p>One-off shoots or ongoing monthly content — pick what fits.</p>
+                    <div class="toggle" data-toggle>
+                        <button class="active" data-mode="single">Per project</button>
+                        <button data-mode="monthly">Monthly</button>
+                    </div>
+                </div>
+
+                <div class="pricing">
+                    <article class="plan glass reveal">
+                        <h3>Portrait</h3>
+                        <p class="plan-desc">A focused session for personal photos or a profile refresh.</p>
+                        <div class="price price-swap" data-single="$30" data-single-unit="/ session" data-monthly="$90" data-monthly-unit="/ month">
+                            <strong>$30</strong><span>/ session</span>
+                        </div>
+                        <ul>
+                            <li><i class="fa-solid fa-check"></i>1 hour shoot</li>
+                            <li><i class="fa-solid fa-check"></i>15 edited photos</li>
+                            <li><i class="fa-solid fa-check"></i>Online gallery delivery</li>
+                        </ul>
+                        <a href="https://t.me/one_hostile_person" class="btn btn-outline" target="_blank" rel="noopener">Book</a>
+                    </article>
+
+                    <article class="plan glass featured reveal" data-delay="0.1">
+                        <span class="badge">Most Popular</span>
+                        <h3>Event Pro</h3>
+                        <p class="plan-desc">Full coverage of a conference, celebration or school event.</p>
+                        <div class="price price-swap" data-single="$80" data-single-unit="/ event" data-monthly="$240" data-monthly-unit="/ month">
+                            <strong>$80</strong><span>/ event</span>
+                        </div>
+                        <ul>
+                            <li><i class="fa-solid fa-check"></i>Photo + short video recap</li>
+                            <li><i class="fa-solid fa-check"></i>60+ edited photos</li>
+                            <li><i class="fa-solid fa-check"></i>Vertical reel for socials</li>
+                            <li><i class="fa-solid fa-check"></i>48h delivery</li>
+                        </ul>
+                        <a href="https://t.me/one_hostile_person" class="btn btn-solid" target="_blank" rel="noopener">Book <i class="fa-solid fa-arrow-right"></i></a>
+                    </article>
+
+                    <article class="plan glass reveal" data-delay="0.2">
+                        <h3>Studio</h3>
+                        <p class="plan-desc">Visuals plus code — a site, app screen or bot for your project.</p>
+                        <div class="price price-swap" data-single="$200" data-single-unit="/ project" data-monthly="$450" data-monthly-unit="/ month">
+                            <strong>$200</strong><span>/ project</span>
+                        </div>
+                        <ul>
+                            <li><i class="fa-solid fa-check"></i>Landing page or Telegram bot</li>
+                            <li><i class="fa-solid fa-check"></i>Custom photo content</li>
+                            <li><i class="fa-solid fa-check"></i>UI design included</li>
+                        </ul>
+                        <a href="https://t.me/one_hostile_person" class="btn btn-outline" target="_blank" rel="noopener">Discuss</a>
+                    </article>
+                </div>
+            </div>
+        </section>
+
+        <!-- ============ TEAM / ABOUT ============ -->
+        <section class="section" id="about">
+            <div class="container">
+                <div class="section-head reveal">
+                    <span class="label">Behind the lens</span>
+                    <h2>The person &amp; <em>the tool</em></h2>
+                </div>
+                <div class="team">
+                    <article class="member glass reveal">
+                        <div class="photo"><img src="logo.jpg" alt="Shohjahon Sharobiddinov" loading="lazy"></div>
+                        <div class="caption">
+                            <div>
+                                <h3>Shohjahon Sharobiddinov</h3>
+                                <span class="role">Photographer &amp; Developer</span>
+                            </div>
+                            <a href="https://github.com/onehostileguy645" class="round-link" target="_blank" rel="noopener" aria-label="GitHub"><i class="fa-solid fa-arrow-right"></i></a>
+                        </div>
+                    </article>
+                    <article class="member glass reveal" data-delay="0.1">
+                        <div class="photo"><img src="photography.jpg" alt="Ornate mosque dome ceiling" loading="lazy"></div>
+                        <div class="caption">
+                            <div>
+                                <h3>The Gallery</h3>
+                                <span class="role">Shot on Sony ZV-E10</span>
+                            </div>
+                            <a href="photography.html" class="round-link" aria-label="Photography"><i class="fa-solid fa-arrow-right"></i></a>
+                        </div>
+                    </article>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <!-- ============ FOOTER ============ -->
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-grid">
+                <div class="footer-brand">
+                    <a href="index.html" class="logo">Shohjahon<span>.</span></a>
+                    <p>Photography, video, design and code — made with care.</p>
+                    <div class="socials">
+                        <a href="https://www.instagram.com/1000sausages" target="_blank" rel="noopener" aria-label="Instagram"><i class="fa-brands fa-instagram"></i></a>
+                        <a href="https://github.com/onehostileguy645" target="_blank" rel="noopener" aria-label="GitHub"><i class="fa-brands fa-github"></i></a>
+                        <a href="https://t.me/one_hostile_person" target="_blank" rel="noopener" aria-label="Telegram"><i class="fa-brands fa-telegram"></i></a>
+                    </div>
+                </div>
+                <div>
+                    <h4>Pages</h4>
+                    <ul>
+                        <li><a href="index.html">Home</a></li>
+                        <li><a href="photography.html">Photography</a></li>
+                        <li><a href="android.html">Android</a></li>
+                    </ul>
+                </div>
+                <div>
+                    <h4>Skills</h4>
+                    <ul>
+                        <li><a href="photography.html">Photo &amp; Video</a></li>
+                        <li><a href="android.html">Jetpack Compose</a></li>
+                        <li><a href="index.html#skills">Web &amp; Bots</a></li>
+                    </ul>
+                </div>
+                <div>
+                    <h4>Contact</h4>
+                    <ul>
+                        <li><a href="https://t.me/one_hostile_person" target="_blank" rel="noopener">Telegram</a></li>
+                        <li><a href="https://www.instagram.com/1000sausages" target="_blank" rel="noopener">Instagram</a></li>
+                        <li><a href="https://github.com/onehostileguy645" target="_blank" rel="noopener">GitHub</a></li>
+                    </ul>
+                </div>
+                <div class="digest footer-digest">
+                    <h4>Say Hi</h4>
+                    <p>Drop a message — it opens my Telegram with your text copied.</p>
+                    <form class="digest-form" data-target="https://t.me/one_hostile_person">
+                        <input type="text" placeholder="Your message..." aria-label="Your message">
+                        <button type="submit" aria-label="Send"><i class="fa-solid fa-arrow-right"></i></button>
+                    </form>
+                    <p class="digest-note"></p>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <span>© <span data-year></span> Shohjahon Sharobiddinov</span>
+                <span>Muhammad Al-Khwarizmi School</span>
+            </div>
+        </div>
+    </footer>
+
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/gsap.min.js"></script>
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/ScrollTrigger.min.js"></script>
+    <script src="app.js"></script>
 </body>
 </html>
