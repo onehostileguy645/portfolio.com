@@ -3,32 +3,166 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="p:domain_verify" content="ae7cb940c848116039fbca757d6b8b10"/>
+    <meta name="description" content="Shohjahon Sharobiddinov — photographer, videographer, designer and mobile & frontend developer.">
+    <meta name="theme-color" content="#0a0a0a">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
     <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css">
     <link rel="stylesheet" href="style.css">
-    <title>Document</title>
+    <title>Android Development — Shohjahon</title>
 </head>
 <body>
-    <header>
-        <a href="#" class="logo">Shohjahon</a>
-        <nav>
-            <a href="index.html" >Home</a>
+    <!-- ============ NAVIGATION ============ -->
+    <header class="navbar">
+        <a href="index.html" class="logo">Shohjahon<span>.</span></a>
+        <nav class="nav-links">
+            <a href="index.html">Home</a>
             <a href="photography.html">Photography</a>
-            <a href="#" class="active">Android Development</a>
+            <a href="android.html" class="active">Android</a>
+            <a href="index.html#services">Services</a>
         </nav>
-        <div id="dark-mode"><i class="fa-solid fa-moon"></i></div>
-        
+        <a href="https://t.me/one_hostile_person" class="nav-cta" target="_blank" rel="noopener">Let's Talk</a>
+        <button class="nav-toggle" aria-label="Menu"><i class="fa-solid fa-bars"></i></button>
     </header>
-    <section class="home">
-        <div class="home-content">
-            <h1>Android Development</h1>
-            <p>One of the sample projects that i create is sample calc 😅. Also I created an UI copy of whats app. You can see it on GitHub. Mainly, I use Jetpack Compose, but I studied XMLS UI both on Java and Kotlin for 1 year</p>
+
+    <main>
+        <section class="page-hero">
+            <div class="container">
+                <span class="label reveal" style="display:inline-block">Android Development</span>
+                <h1 class="reveal">Apps built with<br><em>Jetpack Compose</em></h1>
+                <p class="reveal">Mainly I use Jetpack Compose, but I studied XML UI in both Java and Kotlin for a year.</p>
+                <div class="cta-group reveal">
+                    <a href="https://github.com/onehostileguy645" class="btn btn-outline" target="_blank" rel="noopener"><i class="fa-brands fa-github"></i> GitHub</a>
+                    <a href="https://t.me/one_hostile_person" class="btn btn-solid" target="_blank" rel="noopener">Get in Touch <i class="fa-solid fa-arrow-right"></i></a>
+                </div>
+            </div>
+        </section>
+
+        <section class="section" style="padding-top:60px">
+            <div class="container">
+                <div class="split">
+                    <div class="phone-stage glass reveal">
+                        <div class="phone"><img src="samplecalc.png" alt="Sample Calc app screenshot"></div>
+                    </div>
+                    <div class="panel glass reveal" data-delay="0.1">
+                        <span class="label">Project 01</span>
+                        <h3>Sample Calc 😅</h3>
+                        <p>One of the sample projects I created — a clean calculator built to practise Compose layouts, state and theming.</p>
+                        <div class="tags">
+                            <span class="tag">Kotlin</span>
+                            <span class="tag">Jetpack Compose</span>
+                            <span class="tag">Material</span>
+                        </div>
+                        <ul class="spec-list">
+                            <li><span>Project 02</span><span>WhatsApp UI copy</span></li>
+                            <li><span>Source</span><span><a href="https://github.com/onehostileguy645" target="_blank" rel="noopener" class="gold">GitHub ↗</a></span></li>
+                        </ul>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <section class="section" style="padding-top:40px">
+            <div class="container">
+                <div class="section-head reveal">
+                    <span class="label">Toolkit</span>
+                    <h2>What I <em>build with</em></h2>
+                </div>
+                <div class="features">
+                    <article class="feature glass reveal">
+                        <div class="icon"><i class="fa-solid fa-layer-group"></i></div>
+                        <h3>Jetpack Compose</h3>
+                        <p>My main toolkit — declarative UI, state hoisting and Material theming.</p>
+                    </article>
+                    <article class="feature glass reveal" data-delay="0.08">
+                        <div class="icon"><i class="fa-brands fa-java"></i></div>
+                        <h3>Java &amp; XML</h3>
+                        <p>A year of classic Android views — layouts, adapters and activities in Java.</p>
+                    </article>
+                    <article class="feature glass reveal" data-delay="0.16">
+                        <div class="icon"><i class="fa-solid fa-k"></i></div>
+                        <h3>Kotlin</h3>
+                        <p>Modern Android language for both XML-based and Compose projects.</p>
+                    </article>
+                    <article class="feature glass reveal" data-delay="0.24">
+                        <div class="icon"><i class="fa-brands fa-telegram"></i></div>
+                        <h3>Telegram Bots</h3>
+                        <p>Small automation bots that save time for me and my school.</p>
+                    </article>
+                </div>
+            </div>
+        </section>
+
+        <section class="section" style="padding-top:0">
+            <div class="container">
+                <div class="cta-band glass reveal">
+                    <span class="label">Have an idea?</span>
+                    <h2>Let's build your <em>next app</em></h2>
+                    <div class="cta-group">
+                        <a href="https://t.me/one_hostile_person" class="btn btn-solid" target="_blank" rel="noopener">Message me <i class="fa-solid fa-arrow-right"></i></a>
+                    </div>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <!-- ============ FOOTER ============ -->
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-grid">
+                <div class="footer-brand">
+                    <a href="index.html" class="logo">Shohjahon<span>.</span></a>
+                    <p>Photography, video, design and code — made with care.</p>
+                    <div class="socials">
+                        <a href="https://www.instagram.com/1000sausages" target="_blank" rel="noopener" aria-label="Instagram"><i class="fa-brands fa-instagram"></i></a>
+                        <a href="https://github.com/onehostileguy645" target="_blank" rel="noopener" aria-label="GitHub"><i class="fa-brands fa-github"></i></a>
+                        <a href="https://t.me/one_hostile_person" target="_blank" rel="noopener" aria-label="Telegram"><i class="fa-brands fa-telegram"></i></a>
+                    </div>
+                </div>
+                <div>
+                    <h4>Pages</h4>
+                    <ul>
+                        <li><a href="index.html">Home</a></li>
+                        <li><a href="photography.html">Photography</a></li>
+                        <li><a href="android.html">Android</a></li>
+                    </ul>
+                </div>
+                <div>
+                    <h4>Skills</h4>
+                    <ul>
+                        <li><a href="photography.html">Photo &amp; Video</a></li>
+                        <li><a href="android.html">Jetpack Compose</a></li>
+                        <li><a href="index.html#skills">Web &amp; Bots</a></li>
+                    </ul>
+                </div>
+                <div>
+                    <h4>Contact</h4>
+                    <ul>
+                        <li><a href="https://t.me/one_hostile_person" target="_blank" rel="noopener">Telegram</a></li>
+                        <li><a href="https://www.instagram.com/1000sausages" target="_blank" rel="noopener">Instagram</a></li>
+                        <li><a href="https://github.com/onehostileguy645" target="_blank" rel="noopener">GitHub</a></li>
+                    </ul>
+                </div>
+                <div class="digest footer-digest">
+                    <h4>Say Hi</h4>
+                    <p>Drop a message — it opens my Telegram with your text copied.</p>
+                    <form class="digest-form" data-target="https://t.me/one_hostile_person">
+                        <input type="text" placeholder="Your message..." aria-label="Your message">
+                        <button type="submit" aria-label="Send"><i class="fa-solid fa-arrow-right"></i></button>
+                    </form>
+                    <p class="digest-note"></p>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <span>© <span data-year></span> Shohjahon Sharobiddinov</span>
+                <span>Muhammad Al-Khwarizmi School</span>
+            </div>
         </div>
-        <div class="android-img photograph">
-            <img src="samplecalc.png">
-        </div>
-        
-    </section>
-    <script src="app.js">
-    </script>
+    </footer>
+
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/gsap.min.js"></script>
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/ScrollTrigger.min.js"></script>
+    <script src="app.js"></script>
 </body>
 </html>
