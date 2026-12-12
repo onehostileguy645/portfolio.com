@@ -159,12 +159,26 @@ document.addEventListener('DOMContentLoaded', () => {
         }));
     }
 
+    /* ---------------- Project screenshot switcher ---------------- */
+    document.querySelectorAll('.showcase').forEach(sc => {
+        const main = sc.querySelector('.main-shot');
+        const thumbs = sc.querySelectorAll('.thumb');
+        thumbs.forEach(t => t.addEventListener('click', () => {
+            if (t.classList.contains('active')) return;
+            thumbs.forEach(x => x.classList.toggle('active', x === t));
+            main.classList.add('swapping');
+            const img = new Image();
+            img.onload = () => { main.src = t.dataset.src; main.alt = t.dataset.alt; main.classList.remove('swapping'); };
+            img.src = t.dataset.src;
+        }));
+    });
+
     /* ---------------- Lightbox ---------------- */
     const lightbox = document.querySelector('.lightbox');
     if (lightbox) {
         const img = lightbox.querySelector('img');
-        document.querySelectorAll('.shot').forEach(shot => shot.addEventListener('click', () => {
-            const src = shot.querySelector('img');
+        document.querySelectorAll('.shot, .window-view').forEach(el => el.addEventListener('click', () => {
+            const src = el.querySelector('img');
             img.src = src.src;
             img.alt = src.alt;
             lightbox.classList.add('open');
