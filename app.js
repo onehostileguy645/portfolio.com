@@ -488,6 +488,26 @@
         input.value = '';
         window.open(form.dataset.target, '_blank', 'noopener');
     }));
+    /* ---- pcdoctor version: data/pcdoctor.json is refreshed from the app's update feed on every deploy ---- */
+    let pcdVersion = null;
+    const fillPcd = () => {
+        if (!pcdVersion) return;
+        $$('[data-pcd-version]').forEach(el => { el.textContent = pcdVersion; });
+        const [major, minor = '0'] = pcdVersion.split('.');
+        $$('[data-pcd-count]').forEach(el => {
+            el.dataset.count = `${major}.${minor}`;
+            el.dataset.decimals = String(minor.length);
+            if (!el._counting) el.textContent = el.dataset.count;
+        });
+    };
+    if (location.protocol !== 'file:') fetch('data/pcdoctor.json', { cache: 'no-cache' })
+        .then(r => (r.ok ? r.json() : null))
+        .then(d => {
+            if (d && /^\d+(\.\d+){0,3}$/.test(d.version || '')) { pcdVersion = d.version; fillPcd(); }
+        })
+        .catch(() => { /* keep the version written in the page */ });
+    document.addEventListener('langchange', fillPcd);
+
     const fillYear = () => $$('[data-year]').forEach(el => { el.textContent = new Date().getFullYear(); });
     fillYear();
     document.addEventListener('langchange', () => {
@@ -599,14 +619,15 @@
 
     /* ---- Counters ---- */
     $$('[data-count]').forEach(el => {
-        const target = parseFloat(el.dataset.count);
-        const dec = parseInt(el.dataset.decimals || '0', 10);
+        const dec = () => parseInt(el.dataset.decimals || '0', 10);
         const o = { v: 0 };
-        el.textContent = (0).toFixed(dec);
+        el._counting = true;
+        el.textContent = (0).toFixed(dec());
         gsap.to(o, {
-            v: target, duration: 2, ease: 'power3.out',
+            v: () => parseFloat(el.dataset.count), duration: 2, ease: 'power3.out',
             scrollTrigger: { trigger: el, start: 'top 90%', once: true },
-            onUpdate: () => { el.textContent = o.v.toFixed(dec); }
+            onUpdate: () => { el.textContent = o.v.toFixed(dec()); },
+            onComplete: () => { el._counting = false; el.textContent = parseFloat(el.dataset.count).toFixed(dec()); }
         });
     });
 
