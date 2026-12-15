@@ -5,11 +5,11 @@
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <meta name="p:domain_verify" content="ae7cb940c848116039fbca757d6b8b10"/>
     <title>Work — Shohjahon Sharobiddinov</title>
-    <meta name="description" content="Projects by Shohjahon Sharobiddinov: pcdoctor (Windows app), ROPGAN (insurance web app), a Ticket Booking API in Go and Fitnio, a C++ team project.">
+    <meta name="description" content="Projects by Shohjahon Sharobiddinov: pcdoctor (Windows app), a Ticket Booking API in Go and GymProject, a C++ team project.">
     <meta name="theme-color" content="#0a0a0a">
     <meta property="og:type" content="website">
     <meta property="og:title" content="Work — Shohjahon Sharobiddinov">
-    <meta property="og:description" content="Projects by Shohjahon Sharobiddinov: pcdoctor (Windows app), ROPGAN (insurance web app), a Ticket Booking API in Go and Fitnio, a C++ team project.">
+    <meta property="og:description" content="Projects by Shohjahon Sharobiddinov: pcdoctor (Windows app), a Ticket Booking API in Go and GymProject, a C++ team project.">
     <meta property="og:image" content="https://onehostileguy645.github.io/portfolio.com/og-image.jpg">
     <meta name="twitter:card" content="summary_large_image">
     <link rel="icon" href="favicon.svg" type="image/svg+xml">
@@ -34,6 +34,10 @@
             <a href="index.html#contact"><span data-text="Contact">Contact</span></a>
         </nav>
         <div class="nav-right">
+            <div class="lang-switch" role="group" aria-label="Language">
+                <button data-lang="en" aria-pressed="true">EN</button>
+                <button data-lang="ru" aria-pressed="false">RU</button>
+            </div>
             <span class="nav-clock" title="My local time"><i></i><span data-clock>UZ --:--</span></span>
             <a href="https://t.me/rawx_raw" class="nav-cta magnetic" target="_blank" rel="noopener">Let's Talk</a>
             <button class="nav-toggle" aria-label="Menu" aria-expanded="false"><i></i><i></i></button>
@@ -44,17 +48,16 @@
         <section class="page-hero">
             <canvas class="neural-canvas" aria-hidden="true"></canvas>
             <div class="container">
-                <span class="label reveal" style="display:inline-block">Work · 4 projects</span>
+                <span class="label reveal" style="display:inline-block">Work · 3 projects</span>
                 <h1 class="display split-title">
                     <span class="split-line"><span>Software that <em>explains</em>,</span></span>
                     <span class="split-line"><span>systems that <em>work</em></span></span>
                 </h1>
-                <p class="reveal">A Windows app for people who don't know computers, an insurance web app, a Go API and a C++ team project.</p>
+                <p class="reveal">A Windows app for people who don't know computers, a REST API in Go and a C++ program made by our team.</p>
                 <nav class="proj-index reveal" aria-label="Projects">
                     <a href="#pcdoctor"><b>01</b>pcdoctor</a>
-                    <a href="#ropgan"><b>02</b>ROPGAN</a>
-                    <a href="#tickets"><b>03</b>Ticket API</a>
-                    <a href="#fitnio"><b>04</b>Fitnio</a>
+                    <a href="#tickets"><b>02</b>Ticket API</a>
+                    <a href="#gym"><b>03</b>GymProject</a>
                 </nav>
             </div>
         </section>
@@ -101,49 +104,12 @@
             </div>
         </section>
 
-        <!-- ============ 02 ROPGAN ============ -->
-        <section class="section project" id="ropgan">
+        <!-- ============ 02 Ticket Booking API ============ -->
+        <section class="section project" id="tickets">
             <div class="container">
                 <div class="project-grid reverse">
                     <div class="project-info reveal">
-                        <span class="label">Project 02 · Web app</span>
-                        <h2>ROPGAN</h2>
-                        <p class="lead">An online car-insurance service for Uzbekistan: compare offers and apply for OSAGO or KASKO in about five minutes, without visiting an office.</p>
-                        <p>Behind the front end, serverless API routes talk to a real insurance company's OSAGO system to calculate prices and submit applications.</p>
-                        <ul class="checks">
-                            <li><i class="fa-solid fa-check"></i>Step-by-step flow: insurance type → car details → price</li>
-                            <li><i class="fa-solid fa-check"></i>Personal dashboard with active and expired policies</li>
-                            <li><i class="fa-solid fa-check"></i>Payment and policy history, affiliate program, settings</li>
-                            <li><i class="fa-solid fa-check"></i>Login by phone number, contact form</li>
-                        </ul>
-                        <div class="tags"><span class="tag">React 19</span><span class="tag">React Router</span><span class="tag">Node.js</span><span class="tag">Express</span><span class="tag">Vercel</span></div>
-                        <div class="cta-group" style="justify-content:flex-start;margin-top:32px">
-                            <a href="https://webpolis.vercel.app" class="btn btn-solid magnetic" target="_blank" rel="noopener">Live site <i class="fa-solid fa-arrow-right"></i></a>
-                        </div>
-                    </div>
-                    <div class="showcase reveal" data-delay="0.1">
-                        <div class="window glass">
-                            <div class="window-bar"><span></span><span></span><span></span><em>ROPGAN — online insurance</em></div>
-                            <button class="window-view" aria-label="Open full size" data-cursor="Zoom"><img class="main-shot" src="projects/ropgan-home.jpg" alt="Home page: apply for OSAGO insurance online in 5 minutes"></button>
-                        </div>
-                        <div class="thumbs">
-                            <button class="thumb active" data-src="projects/ropgan-home.jpg" data-alt="Home page: apply for OSAGO insurance online in 5 minutes" aria-label="Home page: apply for OSAGO insurance online in 5 minutes"><img src="projects/ropgan-home.jpg" alt="" loading="lazy"></button>
-                            <button class="thumb" data-src="projects/ropgan-calc.jpg" data-alt="Choose insurance type: OSAGO or KASKO" aria-label="Choose insurance type: OSAGO or KASKO"><img src="projects/ropgan-calc.jpg" alt="" loading="lazy"></button>
-                            <button class="thumb" data-src="projects/ropgan-dash.jpg" data-alt="Personal dashboard: my insurance documents" aria-label="Personal dashboard: my insurance documents"><img src="projects/ropgan-dash.jpg" alt="" loading="lazy"></button>
-                            <button class="thumb" data-src="projects/ropgan-history.jpg" data-alt="History of policies and payments" aria-label="History of policies and payments"><img src="projects/ropgan-history.jpg" alt="" loading="lazy"></button>
-                            <button class="thumb" data-src="projects/ropgan-contacts.jpg" data-alt="Contacts page with a message form" aria-label="Contacts page with a message form"><img src="projects/ropgan-contacts.jpg" alt="" loading="lazy"></button>
-                        </div>
-                    </div>
-                </div>
-            </div>
-        </section>
-
-        <!-- ============ 03 Ticket Booking API ============ -->
-        <section class="section project" id="tickets">
-            <div class="container">
-                <div class="project-grid">
-                    <div class="project-info reveal">
-                        <span class="label">Project 03 · Backend</span>
+                        <span class="label">Project 02 · Backend</span>
                         <h2>Ticket Booking API</h2>
                         <p class="lead">A REST API for events and tickets — the server side of a booking app: sign up, browse events, get a ticket with a QR code, and check it at the door.</p>
                         <p>Built with a clean layered structure: handlers → services → repositories → models, so each part can be changed and tested on its own.</p>
@@ -190,15 +156,15 @@ handlers.NewTicketHandler(private.Group(<span class="s">"/ticket"</span>), ticke
             </div>
         </section>
 
-        <!-- ============ 04 Fitnio ============ -->
-        <section class="section project" id="fitnio">
+        <!-- ============ 03 GymProject ============ -->
+        <section class="section project" id="gym">
             <div class="container">
-                <div class="project-grid reverse">
+                <div class="project-grid">
                     <div class="project-info reveal">
-                        <span class="label">Project 04 · Team project</span>
-                        <h2>Fitnio</h2>
-                        <p class="lead">A gym management system in C++ — memberships, personal progress, workouts, diet plans, trainers and recommendations, all from one console menu.</p>
-                        <p>Built together with two teammates: each module lives in its own folder, and every change came in through branches and pull requests.</p>
+                        <span class="label">Project 03 · Team project</span>
+                        <h2>GymProject</h2>
+                        <p class="lead">Fitnio Management System — a console program for a gym in C++: memberships, personal progress, workouts, diet plans, trainers and recommendations, all from one menu.</p>
+                        <p>Made by our team of three: each module lives in its own folder, and every change came in through branches and pull requests.</p>
                         <ul class="checks">
                             <li><i class="fa-solid fa-check"></i>Eight modules with clear header / implementation split</li>
                             <li><i class="fa-solid fa-check"></i>Persistent storage in binary files — no database needed</li>
@@ -212,7 +178,7 @@ handlers.NewTicketHandler(private.Group(<span class="s">"/ticket"</span>), ticke
                     </div>
                     <div class="showcase reveal" data-delay="0.1">
                         <div class="window glass">
-                            <div class="window-bar"><span></span><span></span><span></span><em>fitnio — ./gym</em></div>
+                            <div class="window-bar"><span></span><span></span><span></span><em>gymproject — ./gym</em></div>
                             <div class="window-view term">
                                 <div class="terminal" style="border-radius:18px">
 <pre><span class="g">$</span> cmake --build . && ./gym
@@ -287,9 +253,8 @@ trainers/    user/      recomendation/  utils/
                     <h4>Work</h4>
                     <ul>
                         <li><a href="projects.html#pcdoctor">pcdoctor</a></li>
-                        <li><a href="projects.html#ropgan">ROPGAN</a></li>
                         <li><a href="projects.html#tickets">Ticket API</a></li>
-                        <li><a href="projects.html#fitnio">Fitnio</a></li>
+                        <li><a href="projects.html#gym">GymProject</a></li>
                     </ul>
                 </div>
                 <div>
@@ -321,6 +286,8 @@ trainers/    user/      recomendation/  utils/
     <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/gsap.min.js"></script>
     <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/ScrollTrigger.min.js"></script>
     <script src="https://cdn.jsdelivr.net/npm/lenis@1.1.13/dist/lenis.min.js"></script>
+    <script src="i18n-ru.js"></script>
+    <script src="i18n.js"></script>
     <script src="app.js"></script>
 </body>
 </html>

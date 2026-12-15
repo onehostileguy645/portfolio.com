@@ -15,6 +15,8 @@
     const $ = (s, c = document) => c.querySelector(s);
     const $$ = (s, c = document) => [...c.querySelectorAll(s)];
     const lerp = (a, b, t) => a + (b - a) * t;
+    const t = key => (window.I18N ? window.I18N.t(key) : ({ copied: 'Copied ✓', sent: 'Message copied — paste it in Telegram ✦' })[key]);
+    const lang = () => (window.I18N ? window.I18N.lang : 'en');
 
     /* ---------------- Smooth scroll (Lenis) ---------------- */
     let lenis = null;
@@ -152,12 +154,17 @@
     }));
 
     /* ---------------- Typing text ---------------- */
-    const typing = $('.typing span');
+    const typing = $('.typing span[data-words]');
     if (typing) {
-        const words = (typing.dataset.words || '').split('|').filter(Boolean);
+        let words = (typing.dataset.words || '').split('|').filter(Boolean);
         let w = 0, c = 0, deleting = false;
+        document.addEventListener('langchange', () => {
+            words = (typing.dataset.words || '').split('|').filter(Boolean);
+            w = 0; c = 0; deleting = false;
+            if (reduceMotion) typing.textContent = words[0];
+        });
         const tick = () => {
-            const word = words[w];
+            const word = words[w % words.length];
             c += deleting ? -1 : 1;
             typing.textContent = word.slice(0, c);
             let delay = deleting ? 40 : 90;
@@ -347,18 +354,25 @@
     const toggle = $('[data-toggle]');
     if (toggle) {
         const buttons = $$('button', toggle);
+        let mode = 'single';
+        const render = (animate) => $$('.price-swap').forEach(el => {
+            const set = () => {
+                $('strong', el).textContent = el.dataset[mode];
+                const ru = lang() === 'ru' ? el.dataset[mode + 'UnitRu'] : null;
+                $('span', el).textContent = ru || el.dataset[mode + 'Unit'] || '';
+                el.classList.remove('swapping');
+            };
+            if (!animate) return set();
+            el.classList.add('swapping');
+            setTimeout(set, 200);
+        });
         buttons.forEach(btn => btn.addEventListener('click', () => {
             buttons.forEach(b => b.classList.toggle('active', b === btn));
-            const mode = btn.dataset.mode;
-            $$('.price-swap').forEach(el => {
-                el.classList.add('swapping');
-                setTimeout(() => {
-                    $('strong', el).textContent = el.dataset[mode];
-                    $('span', el).textContent = el.dataset[mode + 'Unit'] || '';
-                    el.classList.remove('swapping');
-                }, 200);
-            });
+            mode = btn.dataset.mode;
+            render(true);
         }));
+        render(false);
+        document.addEventListener('langchange', () => render(false));
     }
 
     /* ---------------- Project screenshot switcher ---------------- */
@@ -458,10 +472,10 @@
     /* ---------------- Copy handle / footer form / year ---------------- */
     $$('[data-copy]').forEach(btn => btn.addEventListener('click', async () => {
         try { await navigator.clipboard.writeText(btn.dataset.copy); } catch (_) { /* ignore */ }
-        const old = btn.textContent;
-        btn.textContent = 'Copied ✓';
+        const old = btn.innerHTML;
+        btn.textContent = t('copied');
         btn.classList.add('done');
-        setTimeout(() => { btn.textContent = old; btn.classList.remove('done'); }, 1800);
+        setTimeout(() => { btn.innerHTML = old; btn.classList.remove('done'); }, 1800);
     }));
     $$('.digest-form').forEach(form => form.addEventListener('submit', async e => {
         e.preventDefault();
@@ -470,11 +484,17 @@
         const text = input.value.trim();
         if (!text) { input.focus(); return; }
         try { await navigator.clipboard.writeText(text); } catch (_) { /* ignore */ }
-        if (note) note.textContent = 'Message copied — paste it in Telegram ✦';
+        if (note) note.textContent = t('sent');
         input.value = '';
         window.open(form.dataset.target, '_blank', 'noopener');
     }));
-    $$('[data-year]').forEach(el => { el.textContent = new Date().getFullYear(); });
+    const fillYear = () => $$('[data-year]').forEach(el => { el.textContent = new Date().getFullYear(); });
+    fillYear();
+    document.addEventListener('langchange', () => {
+        fillYear();
+        $$('.digest-note').forEach(n => { n.textContent = ''; });
+        drawLines();
+    });
 
     /* ==========================================================================
        Motion (GSAP)
@@ -549,7 +569,7 @@
     });
 
     /* ---- Word-by-word text reveal ---- */
-    $$('.reveal-text').forEach(p => {
+    const splitWords = p => {
         const walk = node => {
             [...node.childNodes].forEach(n => {
                 if (n.nodeType === 3) {
@@ -564,7 +584,17 @@
             });
         };
         walk(p);
-        gsap.to($$('.w', p), { opacity: 1, stagger: 0.05, ease: 'none', scrollTrigger: { trigger: p, start: 'top 80%', end: 'bottom 45%', scrub: true } });
+    };
+    const wordTween = p => gsap.to($$('.w', p), { opacity: 1, stagger: 0.05, ease: 'none', scrollTrigger: { trigger: p, start: 'top 80%', end: 'bottom 45%', scrub: true } });
+    $$('.reveal-text').forEach(p => { splitWords(p); p._st = wordTween(p); });
+    document.addEventListener('langchange', () => {
+        $$('.reveal-text').forEach(p => {
+            if (p._st) { if (p._st.scrollTrigger) p._st.scrollTrigger.kill(); p._st.kill(); }
+            splitWords(p);
+            if (p.getBoundingClientRect().top < innerHeight * 0.8) gsap.set($$('.w', p), { opacity: 1 });
+            else p._st = wordTween(p);
+        });
+        ST.refresh();
     });
 
     /* ---- Counters ---- */

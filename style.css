@@ -349,6 +349,11 @@ button { cursor: pointer; }
 .nav-links a.active:hover span { transform: none; }
 
 .nav-right { display: flex; align-items: center; gap: 18px; position: relative; z-index: 2; }
+.lang-switch { display: inline-flex; padding: 3px; border-radius: 999px; border: 1px solid var(--glass-border); background: var(--glass); }
+.lang-switch button { height: 30px; min-width: 38px; padding: 0 10px; border-radius: 999px; font-size: 10px; font-weight: 600; letter-spacing: 0.15em; color: rgba(255, 255, 255, 0.55); transition: background 0.3s var(--ease), color 0.3s var(--ease); }
+.lang-switch button:hover { color: var(--white); }
+.lang-switch button[aria-pressed="true"] { background: var(--white); color: #000; }
+.typing-pre { font-weight: inherit; }
 .nav-clock {
     font-size: 11px;
     letter-spacing: 0.15em;

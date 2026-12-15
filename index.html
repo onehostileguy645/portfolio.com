@@ -5,7 +5,7 @@
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <meta name="p:domain_verify" content="ae7cb940c848116039fbca757d6b8b10"/>
     <title>Shohjahon Sharobiddinov — Photographer &amp; Developer</title>
-    <meta name="description" content="Shohjahon Sharobiddinov — school photographer and developer. Windows apps in Python, React web apps, Go APIs and Telegram bots.">
+    <meta name="description" content="Shohjahon Sharobiddinov — school photographer and developer. Windows apps in Python, Go APIs, C++ and Telegram bots.">
     <meta name="theme-color" content="#0a0a0a">
     <meta property="og:type" content="website">
     <meta property="og:title" content="Shohjahon Sharobiddinov — Photographer &amp; Developer">
@@ -41,6 +41,10 @@
             <a href="index.html#contact"><span data-text="Contact">Contact</span></a>
         </nav>
         <div class="nav-right">
+            <div class="lang-switch" role="group" aria-label="Language">
+                <button data-lang="en" aria-pressed="true">EN</button>
+                <button data-lang="ru" aria-pressed="false">RU</button>
+            </div>
             <span class="nav-clock" title="My local time"><i></i><span data-clock>UZ --:--</span></span>
             <a href="https://t.me/rawx_raw" class="nav-cta magnetic" target="_blank" rel="noopener">Let's Talk</a>
             <button class="nav-toggle" aria-label="Menu" aria-expanded="false"><i></i><i></i></button>
@@ -57,7 +61,7 @@
                     <span class="split-line"><span>Capturing <em>moments</em>,</span></span>
                     <span class="split-line"><span>crafting <em>software</em></span></span>
                 </h1>
-                <p class="hero-sub reveal">I'm Shohjahon — a student at Muhammad Al-Khwarizmi School. I photograph every event at my school, and build Windows apps, web apps, APIs and Telegram bots.</p>
+                <p class="hero-sub reveal">I'm Shohjahon — a student at Muhammad Al-Khwarizmi School. I photograph every event at my school, and build Windows apps, APIs, websites and Telegram bots.</p>
                 <div class="cta-group reveal">
                     <a href="projects.html" class="btn btn-outline magnetic" data-cursor="Open">View Work</a>
                     <a href="#contact" class="btn btn-solid magnetic">Get in Touch <i class="fa-solid fa-arrow-right"></i></a>
@@ -97,10 +101,10 @@
                             <div>
                                 <span class="label">Hi, it's</span>
                                 <h3>Shohjahon Sharobiddinov</h3>
-                                <p class="typing">I'm a <span data-words="Photographer|Videographer|Python Developer|Frontend Developer|Go Backend Developer|Telegram Bot Creator"></span></p>
+                                <p class="typing"><b class="typing-pre">I'm a</b> <span data-words="Photographer|Videographer|Python Developer|Frontend Developer|Go Backend Developer|Telegram Bot Creator" data-words-ru="фотограф|видеограф|Python-разработчик|фронтенд-разработчик|Go-бэкенд-разработчик|создатель Telegram-ботов"></span></p>
                             </div>
                             <div class="core-stats">
-                                <div><strong>4</strong><span>Projects</span></div>
+                                <div><strong>3</strong><span>Projects</span></div>
                                 <div><strong>5+</strong><span>Languages</span></div>
                                 <div><strong>4K</strong><span>Video</span></div>
                             </div>
@@ -137,7 +141,7 @@
                     </div>
                     <div>
                         <span class="label reveal"><span class="label-num">01</span>About me</span>
-                        <p class="reveal-text">I'm a student who refuses to pick just one thing. At school events I'm the one <em>behind the camera</em>. The rest of the time I write <em>software that explains itself</em> — a Windows health monitor for people who don't know computers, an online insurance service, and APIs in Go.</p>
+                        <p class="reveal-text">I'm a student who refuses to pick just one thing. At school events I'm the one <em>behind the camera</em>. The rest of the time I write <em>software that explains itself</em> — a Windows health monitor for people who don't know computers, APIs in Go, and a gym system in C++ built with my team.</p>
 
                         <ul class="facts reveal">
                             <li><i class="fa-solid fa-location-dot"></i><div><span>Based in</span><strong>Uzbekistan · UTC+5</strong></div></li>
@@ -207,7 +211,7 @@
                         <h2>Things I've <em>built</em></h2>
                     </div>
                     <div class="reveal" style="display:flex;align-items:center;gap:24px">
-                        <span class="work-count"><b data-work-current>01</b> / 04</span>
+                        <span class="work-count"><b data-work-current>01</b> / 03</span>
                         <a href="projects.html" class="btn btn-outline magnetic">All projects <i class="fa-solid fa-arrow-right"></i></a>
                     </div>
                 </div>
@@ -221,16 +225,6 @@
                             <h3>pcdoctor</h3>
                             <p>Watches the health of a PC and explains it in plain words — built for people who don't know computers. Live readings, history charts, crash journal.</p>
                             <div class="tags"><span class="tag">Python</span><span class="tag">FastAPI</span><span class="tag">SQLite</span></div>
-                            <div class="more">Case study <span class="round-link"><i class="fa-solid fa-arrow-right"></i></span></div>
-                        </div>
-                    </a>
-                    <a href="projects.html#ropgan" class="work-panel glass" data-cursor="Open">
-                        <div class="work-visual"><img src="projects/ropgan-home.jpg" alt="ROPGAN insurance website home page" loading="lazy"></div>
-                        <div class="work-info">
-                            <span class="label">02 · Web app</span>
-                            <h3>ROPGAN</h3>
-                            <p>Car insurance online — OSAGO &amp; KASKO in about five minutes, with a personal dashboard for policies and payments.</p>
-                            <div class="tags"><span class="tag">React</span><span class="tag">Node.js</span><span class="tag">Vercel</span></div>
                             <div class="more">Case study <span class="round-link"><i class="fa-solid fa-arrow-right"></i></span></div>
                         </div>
                     </a>
@@ -253,14 +247,14 @@
                             </div>
                         </div>
                         <div class="work-info">
-                            <span class="label">03 · Backend</span>
+                            <span class="label">02 · Backend</span>
                             <h3>Ticket Booking API</h3>
                             <p>A REST API for events and tickets: JWT auth, protected routes, QR-coded tickets and validation at the door. Runs in Docker next to Postgres.</p>
                             <div class="tags"><span class="tag">Go</span><span class="tag">Fiber</span><span class="tag">Docker</span></div>
                             <div class="more">Case study <span class="round-link"><i class="fa-solid fa-arrow-right"></i></span></div>
                         </div>
                     </a>
-                    <a href="projects.html#fitnio" class="work-panel glass" data-cursor="Open">
+                    <a href="projects.html#gym" class="work-panel glass" data-cursor="Open">
                         <div class="work-visual">
                             <div class="terminal">
                                 <div class="terminal-bar"><span></span><span></span><span></span><em>fitnio — ./gym</em></div>
@@ -278,9 +272,9 @@ Enter your choice: <span class="g">█</span></pre>
                             </div>
                         </div>
                         <div class="work-info">
-                            <span class="label">04 · Team project</span>
-                            <h3>Fitnio</h3>
-                            <p>A gym management system in C++, built with teammates through pull requests: memberships, progress, workouts, diet and trainers.</p>
+                            <span class="label">03 · Team project</span>
+                            <h3>GymProject</h3>
+                            <p>Fitnio — a console gym management system in C++, built by our team through pull requests: memberships, progress, workouts, diet and trainers.</p>
                             <div class="tags"><span class="tag">C++</span><span class="tag">CMake</span><span class="tag">Teamwork</span></div>
                             <div class="more">Case study <span class="round-link"><i class="fa-solid fa-arrow-right"></i></span></div>
                         </div>
@@ -305,29 +299,24 @@ Enter your choice: <span class="g">█</span></pre>
                         <p>Conferences, TED-style talks and celebrations at Muhammad Al-Khwarizmi School — I'm there with the camera.</p>
                     </div>
                     <div class="tl-item alt reveal">
-                        <span class="tl-date">Nov 2025</span>
-                        <h3>Started ROPGAN</h3>
-                        <p>First commit of an online car-insurance service in React.</p>
-                    </div>
-                    <div class="tl-item reveal">
                         <span class="tl-date">Jan 2026</span>
                         <h3>Ticket Booking API</h3>
                         <p>Went backend: Go, Fiber, GORM, PostgreSQL, JWT and Docker.</p>
                     </div>
-                    <div class="tl-item alt reveal">
-                        <span class="tl-date">Apr 2026</span>
-                        <h3>ROPGAN goes live</h3>
-                        <p>Serverless API routes on Vercel connected to a real insurer's OSAGO system.</p>
-                    </div>
                     <div class="tl-item reveal">
                         <span class="tl-date">May 2026</span>
-                        <h3>Fitnio with a team</h3>
+                        <h3>GymProject with a team</h3>
                         <p>A C++ gym system built together — branches, pull requests and code review.</p>
                     </div>
                     <div class="tl-item alt reveal">
                         <span class="tl-date">Dec 2026</span>
                         <h3>pcdoctor 2.6.0</h3>
                         <p>A polished Windows app in three languages, with an installer, history charts and a smooth interface.</p>
+                    </div>
+                    <div class="tl-item reveal">
+                        <span class="tl-date">Dec 2026</span>
+                        <h3>This portfolio</h3>
+                        <p>Designed and built from scratch — neural lines, glass and gold, in English and Russian.</p>
                     </div>
                 </div>
             </div>
@@ -385,7 +374,6 @@ Enter your choice: <span class="g">█</span></pre>
         </section>
 
         <!-- ============ PRICING ============ -->
-        <!-- NOTE: prices below are placeholders — edit data-single / data-monthly to your real rates -->
         <section class="section" id="services" style="padding-top:60px">
             <div class="container">
                 <div class="section-head reveal">
@@ -401,7 +389,7 @@ Enter your choice: <span class="g">█</span></pre>
                     <article class="plan glass spotlight reveal">
                         <h3>Portrait</h3>
                         <p class="plan-desc">A focused session for personal photos or a profile refresh.</p>
-                        <div class="price price-swap" data-single="$30" data-single-unit="/ session" data-monthly="$90" data-monthly-unit="/ month"><strong>$30</strong><span>/ session</span></div>
+                        <div class="price price-swap" data-single="$10" data-single-unit="/ session" data-single-unit-ru="/ съёмка" data-monthly="$30" data-monthly-unit="/ month" data-monthly-unit-ru="/ месяц"><strong>$10</strong><span>/ session</span></div>
                         <ul>
                             <li><i class="fa-solid fa-check"></i>1 hour shoot</li>
                             <li><i class="fa-solid fa-check"></i>15 edited photos</li>
@@ -413,7 +401,7 @@ Enter your choice: <span class="g">█</span></pre>
                         <span class="badge">Most Popular</span>
                         <h3>Event Pro</h3>
                         <p class="plan-desc">Full coverage of a conference, celebration or school event.</p>
-                        <div class="price price-swap" data-single="$80" data-single-unit="/ event" data-monthly="$240" data-monthly-unit="/ month"><strong>$80</strong><span>/ event</span></div>
+                        <div class="price price-swap" data-single="$50" data-single-unit="/ event" data-single-unit-ru="/ событие" data-monthly="$150" data-monthly-unit="/ month" data-monthly-unit-ru="/ месяц"><strong>$50</strong><span>/ event</span></div>
                         <ul>
                             <li><i class="fa-solid fa-check"></i>Photo + short video recap</li>
                             <li><i class="fa-solid fa-check"></i>60+ edited photos</li>
@@ -425,7 +413,7 @@ Enter your choice: <span class="g">█</span></pre>
                     <article class="plan glass spotlight reveal" data-delay="0.2">
                         <h3>Studio</h3>
                         <p class="plan-desc">Visuals plus code — a site, a bot or a small tool for your project.</p>
-                        <div class="price price-swap" data-single="$200" data-single-unit="/ project" data-monthly="$450" data-monthly-unit="/ month"><strong>$200</strong><span>/ project</span></div>
+                        <div class="price price-swap" data-single="$100" data-single-unit="/ project" data-single-unit-ru="/ проект" data-monthly="$300" data-monthly-unit="/ month" data-monthly-unit-ru="/ месяц"><strong>$100</strong><span>/ project</span></div>
                         <ul>
                             <li><i class="fa-solid fa-check"></i>Landing page or Telegram bot</li>
                             <li><i class="fa-solid fa-check"></i>Custom photo content</li>
@@ -485,9 +473,8 @@ Enter your choice: <span class="g">█</span></pre>
                     <h4>Work</h4>
                     <ul>
                         <li><a href="projects.html#pcdoctor">pcdoctor</a></li>
-                        <li><a href="projects.html#ropgan">ROPGAN</a></li>
                         <li><a href="projects.html#tickets">Ticket API</a></li>
-                        <li><a href="projects.html#fitnio">Fitnio</a></li>
+                        <li><a href="projects.html#gym">GymProject</a></li>
                     </ul>
                 </div>
                 <div>
@@ -519,6 +506,8 @@ Enter your choice: <span class="g">█</span></pre>
     <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/gsap.min.js"></script>
     <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/ScrollTrigger.min.js"></script>
     <script src="https://cdn.jsdelivr.net/npm/lenis@1.1.13/dist/lenis.min.js"></script>
+    <script src="i18n-ru.js"></script>
+    <script src="i18n.js"></script>
     <script src="app.js"></script>
 </body>
 </html>
