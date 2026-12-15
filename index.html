@@ -4,42 +4,66 @@
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <meta name="p:domain_verify" content="ae7cb940c848116039fbca757d6b8b10"/>
-    <meta name="description" content="Shohjahon Sharobiddinov — photographer, videographer, designer and mobile & frontend developer.">
+    <title>Shohjahon Sharobiddinov — Photographer &amp; Developer</title>
+    <meta name="description" content="Shohjahon Sharobiddinov — school photographer and developer. Windows apps in Python, React web apps, Go APIs and Telegram bots.">
     <meta name="theme-color" content="#0a0a0a">
+    <meta property="og:type" content="website">
+    <meta property="og:title" content="Shohjahon Sharobiddinov — Photographer &amp; Developer">
+    <meta property="og:description" content="Capturing moments, crafting software. Photography, Python apps, React and Go.">
+    <meta property="og:image" content="https://onehostileguy645.github.io/portfolio.com/og-image.jpg">
+    <meta name="twitter:card" content="summary_large_image">
+    <link rel="icon" href="favicon.svg" type="image/svg+xml">
     <link rel="preconnect" href="https://fonts.googleapis.com">
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
     <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css">
     <link rel="stylesheet" href="style.css">
-    <title>Shohjahon — Photography &amp; Development</title>
 </head>
 <body>
+    <!-- ============ PRELOADER ============ -->
+    <div class="preloader" aria-hidden="true">
+        <div class="preloader-name"><span>Shohjahon</span><span class="gold">.</span></div>
+        <div class="preloader-bar"><i></i></div>
+        <div class="preloader-count">000</div>
+    </div>
+
+    <div class="cursor" aria-hidden="true"></div>
+    <div class="cursor-ring" aria-hidden="true"><span></span></div>
+    <div class="scroll-progress" aria-hidden="true"></div>
+
     <!-- ============ NAVIGATION ============ -->
     <header class="navbar">
         <a href="index.html" class="logo">Shohjahon<span>.</span></a>
-        <nav class="nav-links">
-            <a href="index.html" class="active">Home</a>
-            <a href="photography.html">Photography</a>
-            <a href="projects.html">Projects</a>
-            <a href="#services">Services</a>
+        <nav class="nav-links" aria-label="Main">
+            <a href="index.html" class="active"><span data-text="Home">Home</span></a>
+            <a href="projects.html"><span data-text="Work">Work</span></a>
+            <a href="photography.html"><span data-text="Photography">Photography</span></a>
+            <a href="index.html#about"><span data-text="About">About</span></a>
+            <a href="index.html#contact"><span data-text="Contact">Contact</span></a>
         </nav>
-        <a href="https://t.me/rawx_raw" class="nav-cta" target="_blank" rel="noopener">Let's Talk</a>
-        <button class="nav-toggle" aria-label="Menu"><i class="fa-solid fa-bars"></i></button>
+        <div class="nav-right">
+            <span class="nav-clock" title="My local time"><i></i><span data-clock>UZ --:--</span></span>
+            <a href="https://t.me/rawx_raw" class="nav-cta magnetic" target="_blank" rel="noopener">Let's Talk</a>
+            <button class="nav-toggle" aria-label="Menu" aria-expanded="false"><i></i><i></i></button>
+        </div>
     </header>
 
     <main>
         <!-- ============ HERO ============ -->
         <section class="hero">
+            <canvas class="neural-canvas" aria-hidden="true"></canvas>
             <div class="container">
                 <span class="label hero-eyebrow reveal">Photographer · Developer · Designer</span>
-                <h1 class="reveal">Capturing <em>moments</em>,<br>crafting <em>interfaces</em></h1>
-                <p class="hero-sub reveal">I'm Shohjahon — a student at Muhammad Al-Khwarizmi School. I photograph every event in my school, shoot video, design, and build desktop apps, websites and Telegram bots.</p>
+                <h1 class="split-title">
+                    <span class="split-line"><span>Capturing <em>moments</em>,</span></span>
+                    <span class="split-line"><span>crafting <em>software</em></span></span>
+                </h1>
+                <p class="hero-sub reveal">I'm Shohjahon — a student at Muhammad Al-Khwarizmi School. I photograph every event at my school, and build Windows apps, web apps, APIs and Telegram bots.</p>
                 <div class="cta-group reveal">
-                    <a href="photography.html" class="btn btn-outline">View Work</a>
-                    <a href="https://t.me/rawx_raw" class="btn btn-solid" target="_blank" rel="noopener">Get in Touch <i class="fa-solid fa-arrow-right"></i></a>
+                    <a href="projects.html" class="btn btn-outline magnetic" data-cursor="Open">View Work</a>
+                    <a href="#contact" class="btn btn-solid magnetic">Get in Touch <i class="fa-solid fa-arrow-right"></i></a>
                 </div>
             </div>
 
-            <!-- Neural network stage -->
             <div class="container">
                 <div class="stage reveal">
                     <svg class="node-svg" aria-hidden="true"></svg>
@@ -59,13 +83,13 @@
                         <figcaption>On Stage <small>Events</small></figcaption>
                     </figure>
                     <figure class="satellite glass sat-3" data-node data-depth="1">
-                        <img src="8.jpg" alt="Student speaking at school conference" loading="lazy">
+                        <img src="8.jpg" alt="Student speaking at a school conference" loading="lazy">
                         <figcaption>Conference <small>Reportage</small></figcaption>
                     </figure>
-                    <figure class="satellite glass sat-4" data-node data-depth="1.4">
+                    <a href="projects.html#pcdoctor" class="satellite glass sat-4" data-node data-depth="1.4" data-cursor="Open">
                         <img src="projects/pcdoctor-problem.jpg" alt="pcdoctor Windows app screenshot" loading="lazy">
                         <figcaption>pcdoctor <small>Windows app</small></figcaption>
-                    </figure>
+                    </a>
 
                     <div class="core glass">
                         <div class="core-img"><img src="logo.jpg" alt="Shohjahon Sharobiddinov"></div>
@@ -73,93 +97,299 @@
                             <div>
                                 <span class="label">Hi, it's</span>
                                 <h3>Shohjahon Sharobiddinov</h3>
-                                <p class="typing">I'm a <span data-words="Photographer|Videographer|Designer|Python Developer|Frontend Developer|Telegram Bot Creator"></span></p>
+                                <p class="typing">I'm a <span data-words="Photographer|Videographer|Python Developer|Frontend Developer|Go Backend Developer|Telegram Bot Creator"></span></p>
                             </div>
                             <div class="core-stats">
-                                <div><strong>24.5<small>MP</small></strong><span>Sensor</span></div>
+                                <div><strong>4</strong><span>Projects</span></div>
+                                <div><strong>5+</strong><span>Languages</span></div>
                                 <div><strong>4K</strong><span>Video</span></div>
-                                <div><strong>6+</strong><span>Skills</span></div>
                             </div>
                         </div>
                     </div>
                 </div>
             </div>
+            <div class="scroll-hint">Scroll</div>
         </section>
 
-        <!-- ============ FEATURES ============ -->
-        <section class="section" id="skills">
+        <!-- ============ MARQUEE ============ -->
+        <div class="marquee" aria-hidden="true">
+            <div class="marquee-track">
+                <div class="marquee-group">
+                    <span class="marquee-item">Photography</span>
+                    <span class="marquee-item">Python</span>
+                    <span class="marquee-item">Videography</span>
+                    <span class="marquee-item">React</span>
+                    <span class="marquee-item">Go</span>
+                    <span class="marquee-item">Telegram Bots</span>
+                    <span class="marquee-item">UI Design</span>
+                    <span class="marquee-item">C++</span>
+                </div>
+            </div>
+        </div>
+
+        <!-- ============ ABOUT ============ -->
+        <section class="section" id="about">
+            <div class="container">
+                <div class="about-grid">
+                    <div class="about-portrait glass reveal">
+                        <div class="photo"><img src="logo.jpg" alt="Portrait of Shohjahon Sharobiddinov" loading="lazy"></div>
+                        <div class="badge-float"><strong>Sony ZV-E10</strong>my everyday camera</div>
+                    </div>
+                    <div>
+                        <span class="label reveal"><span class="label-num">01</span>About me</span>
+                        <p class="reveal-text">I'm a student who refuses to pick just one thing. At school events I'm the one <em>behind the camera</em>. The rest of the time I write <em>software that explains itself</em> — a Windows health monitor for people who don't know computers, an online insurance service, and APIs in Go.</p>
+
+                        <ul class="facts reveal">
+                            <li><i class="fa-solid fa-location-dot"></i><div><span>Based in</span><strong>Uzbekistan · UTC+5</strong></div></li>
+                            <li><i class="fa-solid fa-graduation-cap"></i><div><span>Studying at</span><strong>Muhammad Al-Khwarizmi School</strong></div></li>
+                            <li><i class="fa-solid fa-camera"></i><div><span>Shooting on</span><strong>Sony ZV-E10 · Lightroom</strong></div></li>
+                            <li><i class="fa-brands fa-telegram"></i><div><span>Fastest reply</span><strong>Telegram — @rawx_raw</strong></div></li>
+                        </ul>
+                    </div>
+                </div>
+
+                <div class="stats">
+                    <div class="stat glass spotlight reveal"><strong><span data-count="17">17</span></strong><span>GitHub repositories</span></div>
+                    <div class="stat glass spotlight reveal" data-delay="0.08"><strong><span data-count="5">5</span><sup>+</sup></strong><span>Programming languages</span></div>
+                    <div class="stat glass spotlight reveal" data-delay="0.16"><strong><span data-count="2.6" data-decimals="1">2.6</span></strong><span>pcdoctor release</span></div>
+                    <div class="stat glass spotlight reveal" data-delay="0.24"><strong><span data-count="24.5" data-decimals="1">24.5</span><sup>MP</sup></strong><span>Camera sensor</span></div>
+                </div>
+            </div>
+        </section>
+
+        <!-- ============ SERVICES / WHAT I DO ============ -->
+        <section class="section" id="skills" style="padding-top:40px">
             <div class="container">
                 <div class="section-head reveal">
-                    <span class="label">What I do</span>
+                    <span class="label"><span class="label-num">02</span>What I do</span>
                     <h2>One person, <em>many lenses</em></h2>
-                    <p>From the first frame to the final pixel — I shoot, edit, design and ship.</p>
+                    <p>From the first frame to the final commit — I shoot, edit, design and ship.</p>
                 </div>
                 <div class="features">
-                    <article class="feature glass reveal">
+                    <article class="feature glass spotlight reveal">
+                        <span class="num">01</span>
                         <div class="icon"><i class="fa-solid fa-camera"></i></div>
                         <h3>Photography</h3>
-                        <p>Event reportage, portraits and architecture. I cover every event in my school on a Sony ZV-E10.</p>
+                        <p>Event reportage, portraits, street and architecture. I cover every event at my school.</p>
+                        <ul><li>Events</li><li>Street</li><li>Architecture</li></ul>
                     </article>
-                    <article class="feature glass reveal" data-delay="0.08">
+                    <article class="feature glass spotlight reveal" data-delay="0.08">
+                        <span class="num">02</span>
                         <div class="icon"><i class="fa-solid fa-video"></i></div>
                         <h3>Videography</h3>
-                        <p>Short films, recaps and reels — up to 4K 24fps, or smooth 100fps slow motion in HD.</p>
+                        <p>Recaps and reels — up to 4K 24fps, or smooth 100fps slow motion in HD.</p>
+                        <ul><li>4K</li><li>Reels</li><li>Slow-mo</li></ul>
                     </article>
-                    <article class="feature glass reveal" data-delay="0.16">
+                    <article class="feature glass spotlight reveal" data-delay="0.16">
+                        <span class="num">03</span>
                         <div class="icon"><i class="fa-brands fa-python"></i></div>
-                        <h3>Desktop Apps</h3>
-                        <p>Python tools for everyday people — like pcdoctor, a Windows health monitor that explains everything in plain words.</p>
+                        <h3>Desktop &amp; Backend</h3>
+                        <p>Python tools for everyday people and REST APIs in Go with PostgreSQL and Docker.</p>
+                        <ul><li>Python</li><li>Go</li><li>SQL</li></ul>
                     </article>
-                    <article class="feature glass reveal" data-delay="0.24">
+                    <article class="feature glass spotlight reveal" data-delay="0.24">
+                        <span class="num">04</span>
                         <div class="icon"><i class="fa-solid fa-code"></i></div>
                         <h3>Web &amp; Bots</h3>
                         <p>React web apps, sites like this one, and Telegram bots that automate the boring parts.</p>
+                        <ul><li>React</li><li>Node</li><li>Bots</li></ul>
                     </article>
                 </div>
             </div>
         </section>
 
-        <!-- ============ SELECTED PROJECTS ============ -->
-        <section class="section" id="projects" style="padding-top:40px">
+        <!-- ============ SELECTED WORK (horizontal) ============ -->
+        <section class="work" id="work">
+            <div class="container work-head">
+                <div class="head-row">
+                    <div class="section-head left reveal">
+                        <span class="label"><span class="label-num">03</span>Selected work</span>
+                        <h2>Things I've <em>built</em></h2>
+                    </div>
+                    <div class="reveal" style="display:flex;align-items:center;gap:24px">
+                        <span class="work-count"><b data-work-current>01</b> / 04</span>
+                        <a href="projects.html" class="btn btn-outline magnetic">All projects <i class="fa-solid fa-arrow-right"></i></a>
+                    </div>
+                </div>
+            </div>
+            <div class="work-pin">
+                <div class="work-track">
+                    <a href="projects.html#pcdoctor" class="work-panel glass" data-cursor="Open">
+                        <div class="work-visual"><img src="projects/pcdoctor-problem.jpg" alt="pcdoctor: a problem detected on the overview tab" loading="lazy"></div>
+                        <div class="work-info">
+                            <span class="label">01 · Windows app</span>
+                            <h3>pcdoctor</h3>
+                            <p>Watches the health of a PC and explains it in plain words — built for people who don't know computers. Live readings, history charts, crash journal.</p>
+                            <div class="tags"><span class="tag">Python</span><span class="tag">FastAPI</span><span class="tag">SQLite</span></div>
+                            <div class="more">Case study <span class="round-link"><i class="fa-solid fa-arrow-right"></i></span></div>
+                        </div>
+                    </a>
+                    <a href="projects.html#ropgan" class="work-panel glass" data-cursor="Open">
+                        <div class="work-visual"><img src="projects/ropgan-home.jpg" alt="ROPGAN insurance website home page" loading="lazy"></div>
+                        <div class="work-info">
+                            <span class="label">02 · Web app</span>
+                            <h3>ROPGAN</h3>
+                            <p>Car insurance online — OSAGO &amp; KASKO in about five minutes, with a personal dashboard for policies and payments.</p>
+                            <div class="tags"><span class="tag">React</span><span class="tag">Node.js</span><span class="tag">Vercel</span></div>
+                            <div class="more">Case study <span class="round-link"><i class="fa-solid fa-arrow-right"></i></span></div>
+                        </div>
+                    </a>
+                    <a href="projects.html#tickets" class="work-panel glass" data-cursor="Open">
+                        <div class="work-visual">
+                            <div class="terminal">
+                                <div class="terminal-bar"><span></span><span></span><span></span><em>ticket-booking — api</em></div>
+<pre><span class="c">// Fiber · GORM · PostgreSQL · JWT</span>
+<span class="m">POST</span>   /api/auth/register
+<span class="m">POST</span>   /api/auth/login
+<span class="m">GET</span>    /api/event         <span class="c">🔒 JWT</span>
+<span class="m">POST</span>   /api/event
+<span class="m">PUT</span>    /api/event/:eventId
+<span class="m">GET</span>    /api/ticket/:id    <span class="c">→ QR code</span>
+<span class="m">POST</span>   /api/ticket/validate
+
+<span class="g">$</span> docker compose up
+<span class="s">✓ ticket-booking-db  healthy</span>
+<span class="s">✓ ticket-booking     :3000</span></pre>
+                            </div>
+                        </div>
+                        <div class="work-info">
+                            <span class="label">03 · Backend</span>
+                            <h3>Ticket Booking API</h3>
+                            <p>A REST API for events and tickets: JWT auth, protected routes, QR-coded tickets and validation at the door. Runs in Docker next to Postgres.</p>
+                            <div class="tags"><span class="tag">Go</span><span class="tag">Fiber</span><span class="tag">Docker</span></div>
+                            <div class="more">Case study <span class="round-link"><i class="fa-solid fa-arrow-right"></i></span></div>
+                        </div>
+                    </a>
+                    <a href="projects.html#fitnio" class="work-panel glass" data-cursor="Open">
+                        <div class="work-visual">
+                            <div class="terminal">
+                                <div class="terminal-bar"><span></span><span></span><span></span><em>fitnio — ./gym</em></div>
+<pre>Welcome to the <span class="k">Fitnio Management System!</span>
+Please log in to continue.
+
+--------- Main Menu ---------
+<span class="m">1.</span> Membership
+<span class="m">2.</span> Your progress
+<span class="m">3.</span> Workouts
+<span class="m">4.</span> Diet
+<span class="m">5.</span> Recommendations
+<span class="m">6.</span> Exit
+Enter your choice: <span class="g">█</span></pre>
+                            </div>
+                        </div>
+                        <div class="work-info">
+                            <span class="label">04 · Team project</span>
+                            <h3>Fitnio</h3>
+                            <p>A gym management system in C++, built with teammates through pull requests: memberships, progress, workouts, diet and trainers.</p>
+                            <div class="tags"><span class="tag">C++</span><span class="tag">CMake</span><span class="tag">Teamwork</span></div>
+                            <div class="more">Case study <span class="round-link"><i class="fa-solid fa-arrow-right"></i></span></div>
+                        </div>
+                    </a>
+                </div>
+            </div>
+        </section>
+
+        <!-- ============ JOURNEY ============ -->
+        <section class="section" id="journey">
             <div class="container">
                 <div class="section-head reveal">
-                    <span class="label">Selected projects</span>
-                    <h2>Things I've <em>built</em></h2>
-                    <p>The two projects I'm proudest of — finished software that real people can use.</p>
+                    <span class="label"><span class="label-num">04</span>Journey</span>
+                    <h2>The road <em>so far</em></h2>
+                    <p>Straight from my commit history.</p>
                 </div>
-                <div class="proj-cards">
-                    <a href="projects.html#pcdoctor" class="proj-card glass reveal">
-                        <div class="proj-shot"><img src="projects/pcdoctor-problem.jpg" alt="pcdoctor app showing a detected problem" loading="lazy"></div>
-                        <div class="proj-meta">
-                            <div>
-                                <span class="label">Windows app · Python</span>
-                                <h3>pcdoctor</h3>
-                                <p>Watches your PC's health and explains it in plain words — built for people who don't know computers.</p>
-                            </div>
-                            <span class="round-link"><i class="fa-solid fa-arrow-right"></i></span>
-                        </div>
-                    </a>
-                    <a href="projects.html#ropgan" class="proj-card glass reveal" data-delay="0.1">
-                        <div class="proj-shot"><img src="projects/ropgan-home.jpg" alt="ROPGAN insurance website home page" loading="lazy"></div>
-                        <div class="proj-meta">
-                            <div>
-                                <span class="label">Web app · React</span>
-                                <h3>ROPGAN</h3>
-                                <p>Car insurance online (OSAGO &amp; KASKO) in 5 minutes, with a personal policy dashboard.</p>
-                            </div>
-                            <span class="round-link"><i class="fa-solid fa-arrow-right"></i></span>
-                        </div>
-                    </a>
+                <div class="timeline">
+                    <div class="timeline-line"><i></i></div>
+                    <div class="tl-item reveal">
+                        <span class="tl-date">Every event</span>
+                        <h3>School photographer</h3>
+                        <p>Conferences, TED-style talks and celebrations at Muhammad Al-Khwarizmi School — I'm there with the camera.</p>
+                    </div>
+                    <div class="tl-item alt reveal">
+                        <span class="tl-date">Nov 2025</span>
+                        <h3>Started ROPGAN</h3>
+                        <p>First commit of an online car-insurance service in React.</p>
+                    </div>
+                    <div class="tl-item reveal">
+                        <span class="tl-date">Jan 2026</span>
+                        <h3>Ticket Booking API</h3>
+                        <p>Went backend: Go, Fiber, GORM, PostgreSQL, JWT and Docker.</p>
+                    </div>
+                    <div class="tl-item alt reveal">
+                        <span class="tl-date">Apr 2026</span>
+                        <h3>ROPGAN goes live</h3>
+                        <p>Serverless API routes on Vercel connected to a real insurer's OSAGO system.</p>
+                    </div>
+                    <div class="tl-item reveal">
+                        <span class="tl-date">May 2026</span>
+                        <h3>Fitnio with a team</h3>
+                        <p>A C++ gym system built together — branches, pull requests and code review.</p>
+                    </div>
+                    <div class="tl-item alt reveal">
+                        <span class="tl-date">Dec 2026</span>
+                        <h3>pcdoctor 2.6.0</h3>
+                        <p>A polished Windows app in three languages, with an installer, history charts and a smooth interface.</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- ============ PHOTO MOSAIC ============ -->
+        <section class="section" id="photos" style="padding-top:60px">
+            <div class="container">
+                <div class="head-row">
+                    <div class="section-head left reveal">
+                        <span class="label"><span class="label-num">05</span>Through the lens</span>
+                        <h2>Light, stone <em>&amp; people</em></h2>
+                    </div>
+                    <a href="photography.html" class="btn btn-outline magnetic reveal">Full gallery <i class="fa-solid fa-arrow-right"></i></a>
+                </div>
+                <div class="mosaic">
+                    <div class="mosaic-col" data-speed="-40">
+                        <a href="photography.html" class="glass" data-cursor="View"><figure><img src="1.jpg" alt="Mosque facade under a bright sky" loading="lazy"><figcaption>Architecture</figcaption></figure></a>
+                        <a href="photography.html" class="glass" data-cursor="View"><figure><img src="5.jpg" alt="Student at a conference table" loading="lazy"><figcaption>Events</figcaption></figure></a>
+                    </div>
+                    <div class="mosaic-col" data-speed="60">
+                        <a href="photography.html" class="glass" data-cursor="View"><figure><img src="10.jpg" alt="Figure inside an ornate madrasa" loading="lazy"><figcaption>Architecture</figcaption></figure></a>
+                        <a href="photography.html" class="glass" data-cursor="View"><figure><img src="9.jpg" alt="Silhouette over the city at dusk" loading="lazy"><figcaption>Street</figcaption></figure></a>
+                    </div>
+                    <div class="mosaic-col" data-speed="-20">
+                        <a href="photography.html" class="glass" data-cursor="View"><figure><img src="7.jpg" alt="Speaker at a school event" loading="lazy"><figcaption>Events</figcaption></figure></a>
+                        <a href="photography.html" class="glass" data-cursor="View"><figure><img src="3.jpg" alt="Amphitheatre by the water" loading="lazy"><figcaption>Architecture</figcaption></figure></a>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- ============ STACK ============ -->
+        <section class="section" id="stack" style="padding-top:60px">
+            <div class="container">
+                <div class="section-head reveal">
+                    <span class="label"><span class="label-num">06</span>Toolkit</span>
+                    <h2>What I <em>build with</em></h2>
+                </div>
+                <div class="stack">
+                    <div class="stack-item glass reveal"><i class="fa-brands fa-python"></i><span>Python</span></div>
+                    <div class="stack-item glass reveal" data-delay="0.04"><i class="fa-brands fa-golang"></i><span>Go</span></div>
+                    <div class="stack-item glass reveal" data-delay="0.08"><i class="fa-brands fa-react"></i><span>React</span></div>
+                    <div class="stack-item glass reveal" data-delay="0.12"><i class="fa-brands fa-js"></i><span>JavaScript</span></div>
+                    <div class="stack-item glass reveal" data-delay="0.16"><i class="fa-brands fa-node-js"></i><span>Node.js</span></div>
+                    <div class="stack-item glass reveal" data-delay="0.2"><b class="glyph">C++</b><span>C++</span></div>
+                    <div class="stack-item glass reveal"><i class="fa-brands fa-html5"></i><span>HTML</span></div>
+                    <div class="stack-item glass reveal" data-delay="0.04"><i class="fa-brands fa-css3-alt"></i><span>CSS</span></div>
+                    <div class="stack-item glass reveal" data-delay="0.08"><i class="fa-solid fa-database"></i><span>PostgreSQL</span></div>
+                    <div class="stack-item glass reveal" data-delay="0.12"><i class="fa-brands fa-docker"></i><span>Docker</span></div>
+                    <div class="stack-item glass reveal" data-delay="0.16"><i class="fa-brands fa-git-alt"></i><span>Git</span></div>
+                    <div class="stack-item glass reveal" data-delay="0.2"><i class="fa-solid fa-camera-retro"></i><span>Lightroom</span></div>
                 </div>
             </div>
         </section>
 
         <!-- ============ PRICING ============ -->
         <!-- NOTE: prices below are placeholders — edit data-single / data-monthly to your real rates -->
-        <section class="section" id="services">
+        <section class="section" id="services" style="padding-top:60px">
             <div class="container">
                 <div class="section-head reveal">
-                    <span class="label">Services</span>
+                    <span class="label"><span class="label-num">07</span>Services</span>
                     <h2>Simple, <em>honest</em> rates</h2>
                     <p>One-off shoots or ongoing monthly content — pick what fits.</p>
                     <div class="toggle" data-toggle>
@@ -167,14 +397,11 @@
                         <button data-mode="monthly">Monthly</button>
                     </div>
                 </div>
-
                 <div class="pricing">
-                    <article class="plan glass reveal">
+                    <article class="plan glass spotlight reveal">
                         <h3>Portrait</h3>
                         <p class="plan-desc">A focused session for personal photos or a profile refresh.</p>
-                        <div class="price price-swap" data-single="$30" data-single-unit="/ session" data-monthly="$90" data-monthly-unit="/ month">
-                            <strong>$30</strong><span>/ session</span>
-                        </div>
+                        <div class="price price-swap" data-single="$30" data-single-unit="/ session" data-monthly="$90" data-monthly-unit="/ month"><strong>$30</strong><span>/ session</span></div>
                         <ul>
                             <li><i class="fa-solid fa-check"></i>1 hour shoot</li>
                             <li><i class="fa-solid fa-check"></i>15 edited photos</li>
@@ -182,14 +409,11 @@
                         </ul>
                         <a href="https://t.me/rawx_raw" class="btn btn-outline" target="_blank" rel="noopener">Book</a>
                     </article>
-
                     <article class="plan glass featured reveal" data-delay="0.1">
                         <span class="badge">Most Popular</span>
                         <h3>Event Pro</h3>
                         <p class="plan-desc">Full coverage of a conference, celebration or school event.</p>
-                        <div class="price price-swap" data-single="$80" data-single-unit="/ event" data-monthly="$240" data-monthly-unit="/ month">
-                            <strong>$80</strong><span>/ event</span>
-                        </div>
+                        <div class="price price-swap" data-single="$80" data-single-unit="/ event" data-monthly="$240" data-monthly-unit="/ month"><strong>$80</strong><span>/ event</span></div>
                         <ul>
                             <li><i class="fa-solid fa-check"></i>Photo + short video recap</li>
                             <li><i class="fa-solid fa-check"></i>60+ edited photos</li>
@@ -198,13 +422,10 @@
                         </ul>
                         <a href="https://t.me/rawx_raw" class="btn btn-solid" target="_blank" rel="noopener">Book <i class="fa-solid fa-arrow-right"></i></a>
                     </article>
-
-                    <article class="plan glass reveal" data-delay="0.2">
+                    <article class="plan glass spotlight reveal" data-delay="0.2">
                         <h3>Studio</h3>
-                        <p class="plan-desc">Visuals plus code — a site, app screen or bot for your project.</p>
-                        <div class="price price-swap" data-single="$200" data-single-unit="/ project" data-monthly="$450" data-monthly-unit="/ month">
-                            <strong>$200</strong><span>/ project</span>
-                        </div>
+                        <p class="plan-desc">Visuals plus code — a site, a bot or a small tool for your project.</p>
+                        <div class="price price-swap" data-single="$200" data-single-unit="/ project" data-monthly="$450" data-monthly-unit="/ month"><strong>$200</strong><span>/ project</span></div>
                         <ul>
                             <li><i class="fa-solid fa-check"></i>Landing page or Telegram bot</li>
                             <li><i class="fa-solid fa-check"></i>Custom photo content</li>
@@ -213,37 +434,27 @@
                         <a href="https://t.me/rawx_raw" class="btn btn-outline" target="_blank" rel="noopener">Discuss</a>
                     </article>
                 </div>
+                <p class="pricing-note reveal">Every project is different — message me and I'll give you an exact quote.</p>
             </div>
         </section>
 
-        <!-- ============ TEAM / ABOUT ============ -->
-        <section class="section" id="about">
+        <!-- ============ CONTACT ============ -->
+        <section class="contact" id="contact">
             <div class="container">
-                <div class="section-head reveal">
-                    <span class="label">Behind the lens</span>
-                    <h2>The person &amp; <em>the tool</em></h2>
+                <span class="label reveal"><span class="label-num">08</span>Contact</span>
+                <h2 class="split-title">
+                    <span class="split-line"><span>Let's make</span></span>
+                    <span class="split-line"><span>something <em>great</em></span></span>
+                </h2>
+                <p class="lead reveal">A shoot, a website, a bot or a tool — tell me about it. Telegram is the fastest way to reach me.</p>
+                <div class="contact-handle glass reveal">
+                    <a href="https://t.me/rawx_raw" class="handle" target="_blank" rel="noopener"><i class="fa-brands fa-telegram"></i>@rawx_raw</a>
+                    <button class="copy" data-copy="@rawx_raw">Copy</button>
                 </div>
-                <div class="team">
-                    <article class="member glass reveal">
-                        <div class="photo"><img src="logo.jpg" alt="Shohjahon Sharobiddinov" loading="lazy"></div>
-                        <div class="caption">
-                            <div>
-                                <h3>Shohjahon Sharobiddinov</h3>
-                                <span class="role">Photographer &amp; Developer</span>
-                            </div>
-                            <a href="https://github.com/onehostileguy645" class="round-link" target="_blank" rel="noopener" aria-label="GitHub"><i class="fa-solid fa-arrow-right"></i></a>
-                        </div>
-                    </article>
-                    <article class="member glass reveal" data-delay="0.1">
-                        <div class="photo"><img src="photography.jpg" alt="Ornate mosque dome ceiling" loading="lazy"></div>
-                        <div class="caption">
-                            <div>
-                                <h3>The Gallery</h3>
-                                <span class="role">Shot on Sony ZV-E10</span>
-                            </div>
-                            <a href="photography.html" class="round-link" aria-label="Photography"><i class="fa-solid fa-arrow-right"></i></a>
-                        </div>
-                    </article>
+                <div class="contact-socials reveal">
+                    <a href="https://t.me/rawx_raw" target="_blank" rel="noopener"><i class="fa-brands fa-telegram"></i>Telegram</a>
+                    <a href="https://www.instagram.com/1000sausages" target="_blank" rel="noopener"><i class="fa-brands fa-instagram"></i>Instagram</a>
+                    <a href="https://github.com/onehostileguy645" target="_blank" rel="noopener"><i class="fa-brands fa-github"></i>GitHub</a>
                 </div>
             </div>
         </section>
@@ -266,16 +477,17 @@
                     <h4>Pages</h4>
                     <ul>
                         <li><a href="index.html">Home</a></li>
+                        <li><a href="projects.html">Work</a></li>
                         <li><a href="photography.html">Photography</a></li>
-                        <li><a href="projects.html">Projects</a></li>
                     </ul>
                 </div>
                 <div>
                     <h4>Work</h4>
                     <ul>
-                        <li><a href="photography.html">Photo &amp; Video</a></li>
                         <li><a href="projects.html#pcdoctor">pcdoctor</a></li>
                         <li><a href="projects.html#ropgan">ROPGAN</a></li>
+                        <li><a href="projects.html#tickets">Ticket API</a></li>
+                        <li><a href="projects.html#fitnio">Fitnio</a></li>
                     </ul>
                 </div>
                 <div>
@@ -297,14 +509,16 @@
                 </div>
             </div>
             <div class="footer-bottom">
-                <span>© <span data-year></span> Shohjahon Sharobiddinov</span>
-                <span>Muhammad Al-Khwarizmi School</span>
+                <span>© <span data-year></span> Shohjahon Sharobiddinov · Muhammad Al-Khwarizmi School</span>
+                <a href="#" class="to-top" data-top>Back to top <i class="fa-solid fa-arrow-up"></i></a>
             </div>
         </div>
+        <div class="footer-giant" aria-hidden="true">Shohjahon</div>
     </footer>
 
     <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/gsap.min.js"></script>
     <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/ScrollTrigger.min.js"></script>
+    <script src="https://cdn.jsdelivr.net/npm/lenis@1.1.13/dist/lenis.min.js"></script>
     <script src="app.js"></script>
 </body>
 </html>

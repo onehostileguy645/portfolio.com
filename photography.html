@@ -4,46 +4,87 @@
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <meta name="p:domain_verify" content="ae7cb940c848116039fbca757d6b8b10"/>
-    <meta name="description" content="Shohjahon Sharobiddinov — photographer, videographer, designer and mobile & frontend developer.">
+    <title>Photography — Shohjahon Sharobiddinov</title>
+    <meta name="description" content="Photography by Shohjahon Sharobiddinov — events, street and architecture shot on a Sony ZV-E10.">
     <meta name="theme-color" content="#0a0a0a">
+    <meta property="og:type" content="website">
+    <meta property="og:title" content="Photography — Shohjahon Sharobiddinov">
+    <meta property="og:description" content="Photography by Shohjahon Sharobiddinov — events, street and architecture shot on a Sony ZV-E10.">
+    <meta property="og:image" content="https://onehostileguy645.github.io/portfolio.com/og-image.jpg">
+    <meta name="twitter:card" content="summary_large_image">
+    <link rel="icon" href="favicon.svg" type="image/svg+xml">
     <link rel="preconnect" href="https://fonts.googleapis.com">
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
     <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css">
     <link rel="stylesheet" href="style.css">
-    <title>Photography — Shohjahon</title>
 </head>
 <body>
+    <div class="cursor" aria-hidden="true"></div>
+    <div class="cursor-ring" aria-hidden="true"><span></span></div>
+    <div class="scroll-progress" aria-hidden="true"></div>
+
     <!-- ============ NAVIGATION ============ -->
     <header class="navbar">
         <a href="index.html" class="logo">Shohjahon<span>.</span></a>
-        <nav class="nav-links">
-            <a href="index.html">Home</a>
-            <a href="photography.html" class="active">Photography</a>
-            <a href="projects.html">Projects</a>
-            <a href="index.html#services">Services</a>
+        <nav class="nav-links" aria-label="Main">
+            <a href="index.html"><span data-text="Home">Home</span></a>
+            <a href="projects.html"><span data-text="Work">Work</span></a>
+            <a href="photography.html" class="active"><span data-text="Photography">Photography</span></a>
+            <a href="index.html#about"><span data-text="About">About</span></a>
+            <a href="index.html#contact"><span data-text="Contact">Contact</span></a>
         </nav>
-        <a href="https://t.me/rawx_raw" class="nav-cta" target="_blank" rel="noopener">Let's Talk</a>
-        <button class="nav-toggle" aria-label="Menu"><i class="fa-solid fa-bars"></i></button>
+        <div class="nav-right">
+            <span class="nav-clock" title="My local time"><i></i><span data-clock>UZ --:--</span></span>
+            <a href="https://t.me/rawx_raw" class="nav-cta magnetic" target="_blank" rel="noopener">Let's Talk</a>
+            <button class="nav-toggle" aria-label="Menu" aria-expanded="false"><i></i><i></i></button>
+        </div>
     </header>
 
     <main>
         <section class="page-hero">
+            <canvas class="neural-canvas" aria-hidden="true"></canvas>
             <div class="container">
                 <div class="reveal" style="display:flex;justify-content:center">
                     <div class="live-pill"><span class="dot"></span><span class="live">LIVE</span><span class="status">Shooting school events this season</span></div>
                 </div>
-                <h1 class="reveal">The art of <em>light</em><br>&amp; <em>moment</em></h1>
-                <p class="reveal">Architecture, street and event reportage — every frame from the events of Muhammad Al-Khwarizmi School and beyond.</p>
+                <h1 class="display split-title">
+                    <span class="split-line"><span>The art of <em>light</em></span></span>
+                    <span class="split-line"><span>&amp; <em>moment</em></span></span>
+                </h1>
+                <p class="reveal">Events, street and architecture — frames from Muhammad Al-Khwarizmi School and the cities around it.</p>
             </div>
         </section>
 
         <section class="section" style="padding-top:60px">
             <div class="container">
+                <div class="filters reveal" role="group" aria-label="Filter photos">
+                    <button class="active" data-filter="all">All<sup>10</sup></button>
+                    <button data-filter="events">Events<sup>5</sup></button>
+                    <button data-filter="architecture">Architecture<sup>3</sup></button>
+                    <button data-filter="street">Street<sup>2</sup></button>
+                </div>
+                <div class="gallery">
+                    <button class="shot big glass reveal" data-cat="events" data-delay="0.00" data-cursor="View"><img src="4.jpg" alt="Speaker on a TED-style stage" loading="lazy"><span class="shot-cat">Events</span></button>
+                    <button class="shot glass reveal" data-cat="architecture" data-delay="0.08" data-cursor="View"><img src="1.jpg" alt="Mosque facade under a bright sky" loading="lazy"><span class="shot-cat">Architecture</span></button>
+                    <button class="shot glass reveal" data-cat="street" data-delay="0.16" data-cursor="View"><img src="2.jpg" alt="Night street in Samarkand" loading="lazy"><span class="shot-cat">Street</span></button>
+                    <button class="shot glass reveal" data-cat="events" data-delay="0.00" data-cursor="View"><img src="8.jpg" alt="Student speaking at a conference" loading="lazy"><span class="shot-cat">Events</span></button>
+                    <button class="shot big glass reveal" data-cat="architecture" data-delay="0.08" data-cursor="View"><img src="10.jpg" alt="Figure inside an ornate madrasa" loading="lazy"><span class="shot-cat">Architecture</span></button>
+                    <button class="shot glass reveal" data-cat="events" data-delay="0.16" data-cursor="View"><img src="5.jpg" alt="Student at a conference table" loading="lazy"><span class="shot-cat">Events</span></button>
+                    <button class="shot glass reveal" data-cat="street" data-delay="0.00" data-cursor="View"><img src="9.jpg" alt="Silhouette over the city at dusk" loading="lazy"><span class="shot-cat">Street</span></button>
+                    <button class="shot glass reveal" data-cat="events" data-delay="0.08" data-cursor="View"><img src="7.jpg" alt="Speaker at a school event" loading="lazy"><span class="shot-cat">Events</span></button>
+                    <button class="shot glass reveal" data-cat="architecture" data-delay="0.16" data-cursor="View"><img src="3.jpg" alt="Amphitheatre by the water" loading="lazy"><span class="shot-cat">Architecture</span></button>
+                    <button class="shot glass reveal" data-cat="events" data-delay="0.00" data-cursor="View"><img src="6.jpg" alt="Student listening in the audience" loading="lazy"><span class="shot-cat">Events</span></button>
+                </div>
+            </div>
+        </section>
+
+        <section class="section" style="padding-top:40px">
+            <div class="container">
                 <div class="split">
                     <div class="panel glass reveal">
                         <span class="label">Current gear</span>
                         <h3>Sony ZV-E10</h3>
-                        <p>Currently I shoot on a Sony ZV-E10 — a vlogging camera with a large sensor that handles both stills and video.</p>
+                        <p>A compact camera with a large sensor that handles both stills and video — light enough to carry to every event.</p>
                         <ul class="spec-list">
                             <li><span>Sensor</span><span>24.5 MP</span></li>
                             <li><span>Video</span><span>4K · 24 fps</span></li>
@@ -52,36 +93,33 @@
                         </ul>
                     </div>
                     <div class="member glass reveal" data-delay="0.1">
-                        <div class="photo" style="aspect-ratio:auto;height:100%;min-height:420px"><img src="photography.jpg" alt="Ornate mosque dome ceiling, shot on Sony ZV-E10"></div>
+                        <div class="photo" style="aspect-ratio:auto;height:100%;min-height:420px"><img src="photography.jpg" alt="Ornate mosque dome ceiling, shot on Sony ZV-E10" loading="lazy"></div>
                     </div>
                 </div>
             </div>
         </section>
 
-        <section class="section" style="padding-top:40px">
+        <section class="section" style="padding-top:20px">
             <div class="container">
-                <div class="section-head reveal">
-                    <span class="label">Selected frames</span>
-                    <h2>The <em>gallery</em></h2>
-                    <p>Hover to bring them to colour. Click to open.</p>
-                </div>
-                <div class="gallery">
-                    <figure class="shot glass reveal" data-delay="0.00"><img src="1.jpg" alt="Mosque facade under a bright sky" loading="lazy"></figure>
-                    <figure class="shot glass reveal" data-delay="0.08"><img src="2.jpg" alt="Night street in Samarkand" loading="lazy"></figure>
-                    <figure class="shot glass reveal" data-delay="0.16"><img src="3.jpg" alt="Amphitheatre by the water" loading="lazy"></figure>
-                    <figure class="shot glass reveal" data-delay="0.00"><img src="4.jpg" alt="Speaker on a TED-style stage" loading="lazy"></figure>
-                    <figure class="shot glass reveal" data-delay="0.08"><img src="5.jpg" alt="Student at a conference table" loading="lazy"></figure>
-                    <figure class="shot glass reveal" data-delay="0.16"><img src="6.jpg" alt="Student listening in the audience" loading="lazy"></figure>
-                    <figure class="shot glass reveal" data-delay="0.00"><img src="7.jpg" alt="Speaker at a school event" loading="lazy"></figure>
-                    <figure class="shot glass reveal" data-delay="0.08"><img src="8.jpg" alt="Student speaking at a conference" loading="lazy"></figure>
-                    <figure class="shot glass reveal" data-delay="0.16"><img src="9.jpg" alt="Silhouette over the city at dusk" loading="lazy"></figure>
-                    <figure class="shot glass reveal" data-delay="0.00"><img src="10.jpg" alt="Figure inside an ornate madrasa" loading="lazy"></figure>
+                <div class="cta-band glass reveal">
+                    <span class="label">Need a photographer?</span>
+                    <h2>Let's capture your <em>event</em></h2>
+                    <div class="cta-group">
+                        <a href="https://www.instagram.com/1000sausages" class="btn btn-outline magnetic" target="_blank" rel="noopener"><i class="fa-brands fa-instagram"></i> Instagram</a>
+                        <a href="https://t.me/rawx_raw" class="btn btn-solid magnetic" target="_blank" rel="noopener">Book a shoot <i class="fa-solid fa-arrow-right"></i></a>
+                    </div>
                 </div>
             </div>
         </section>
     </main>
 
-    <div class="lightbox" aria-hidden="true"><img src="" alt=""></div>
+    <div class="lightbox" aria-hidden="true">
+        <img src="" alt="">
+        <button class="lb-btn lb-close" aria-label="Close"><i class="fa-solid fa-xmark"></i></button>
+        <button class="lb-btn lb-prev" aria-label="Previous"><i class="fa-solid fa-arrow-left"></i></button>
+        <button class="lb-btn lb-next" aria-label="Next"><i class="fa-solid fa-arrow-right"></i></button>
+        <p class="lb-caption"></p>
+    </div>
 
     <!-- ============ FOOTER ============ -->
     <footer class="footer">
@@ -100,16 +138,17 @@
                     <h4>Pages</h4>
                     <ul>
                         <li><a href="index.html">Home</a></li>
+                        <li><a href="projects.html">Work</a></li>
                         <li><a href="photography.html">Photography</a></li>
-                        <li><a href="projects.html">Projects</a></li>
                     </ul>
                 </div>
                 <div>
                     <h4>Work</h4>
                     <ul>
-                        <li><a href="photography.html">Photo &amp; Video</a></li>
                         <li><a href="projects.html#pcdoctor">pcdoctor</a></li>
                         <li><a href="projects.html#ropgan">ROPGAN</a></li>
+                        <li><a href="projects.html#tickets">Ticket API</a></li>
+                        <li><a href="projects.html#fitnio">Fitnio</a></li>
                     </ul>
                 </div>
                 <div>
@@ -131,14 +170,16 @@
                 </div>
             </div>
             <div class="footer-bottom">
-                <span>© <span data-year></span> Shohjahon Sharobiddinov</span>
-                <span>Muhammad Al-Khwarizmi School</span>
+                <span>© <span data-year></span> Shohjahon Sharobiddinov · Muhammad Al-Khwarizmi School</span>
+                <a href="#" class="to-top" data-top>Back to top <i class="fa-solid fa-arrow-up"></i></a>
             </div>
         </div>
+        <div class="footer-giant" aria-hidden="true">Shohjahon</div>
     </footer>
 
     <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/gsap.min.js"></script>
     <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/ScrollTrigger.min.js"></script>
+    <script src="https://cdn.jsdelivr.net/npm/lenis@1.1.13/dist/lenis.min.js"></script>
     <script src="app.js"></script>
 </body>
 </html>
